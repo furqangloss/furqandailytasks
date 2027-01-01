@@ -7,6 +7,18 @@
     <link rel="stylesheet" href="mydailytasks.css">
 </head>
 <body>
-    
+    <div>
+        <h1>My Daily Tasks</h1>
+        <form class="frmTasks">
+            <input type="text" id="txtTaskDesc" placeholder="Enter task description" required>
+            <input type="date" id="txtTaskDate" required>
+            <select id="ddlPriority">
+                <option value="0">Low</option>
+                <option value="1">Medium</option>
+                <option value="2">High</option>
+            </select>
+            <button type="button" id="btnAddTask">Add Task</button>
+        </form>
+    </div>
 </body>
 </html>
