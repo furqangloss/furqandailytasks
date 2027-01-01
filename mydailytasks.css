@@ -16,3 +16,32 @@ body{
     border-radius: 10px;
     border: 1px solid burlywood;
 }
+h1{
+    text-align: center;
+    margin-top: 0;
+    color: black;
+}
+.frmTasks{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.frmTasks input, select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+    font-size: 14px;
+}
+#btnAddTask{
+    padding: 10px 16px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+#btnAddTask:hover{
+    background-color: darkblue;
+}
