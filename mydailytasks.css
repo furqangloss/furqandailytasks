@@ -132,3 +132,25 @@ input[type="checkbox"]:checked + label{
     background-color: red;
     color: white;
 }
+@media (max-width: 768px){
+    .container{
+        padding: 15px;
+    }
+    .frmTasks{
+        flex-direction: column;
+    }
+    .frmTasks input, select{
+        width: 100%;
+    }
+    #btnAddTask{
+        width: 100%;
+    }
+    .tskItem{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .tiRight{
+        flex-wrap: wrap;
+    }
+}
