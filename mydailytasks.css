@@ -45,3 +45,22 @@ h1{
 #btnAddTask:hover{
     background-color: darkblue;
 }
+.divfilter{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.btnfilter{
+    padding: 8px 14px;
+    border: 1px solid burlywood;
+    background-color: antiquewhite;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btnfilter.active{
+    background-color: blue;
+    color: white;
+    border-color: darkblue;
+}
