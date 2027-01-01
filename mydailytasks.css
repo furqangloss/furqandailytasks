@@ -64,3 +64,71 @@ h1{
     color: white;
     border-color: darkblue;
 }
+.lstTask{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.tskItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid burlywood;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    background-color: antiquewhite;
+}
+.tiLeft{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+input[type="checkbox"]:checked + label{
+    text-decoration: line-through;
+    color: gray;
+}
+.tiRight{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.priority{
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+.phigh{
+    background-color: red;
+}
+.pmed{
+    background-color: gold;
+    color: black;
+}
+.plow{
+    background-color: green;
+}
+.duedate{
+    font-size: 13px;
+    color: gray;
+}
+.btnEdit{
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    background-color: gold;
+    color: black;
+}
+.btnDelete{
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    background-color: red;
+    color: white;
+}
